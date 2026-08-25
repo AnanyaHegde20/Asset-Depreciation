@@ -1,0 +1,97 @@
+# Asset Depreciation API
+
+A simple Node.js + Express REST API that calculates the straight-line depreciation of an asset year by year.
+
+## Technology Used
+
+- Node.js
+- Express.js
+- JavaScript (ES Modules off — CommonJS)
+- Jest + Supertest (testing)
+
+## Depreciation Formula
+
+Straight-line depreciation:
+
+```
+Annual Depreciation = (Cost - Salvage Value) / Duration
+```
+
+## API Endpoint
+
+```
+POST /calculate_asset_depreciation
+Content-Type: application/json
+```
+
+### Request Example
+
+```json
+{
+  "cost": 50000,
+  "salvageValue": 10000,
+  "duration": 5
+}
+```
+
+### Response Example
+
+```json
+{
+  "yearlyDepreciation": [
+    { "year": 1, "depreciation": 8000 },
+    { "year": 2, "depreciation": 8000 },
+    { "year": 3, "depreciation": 8000 },
+    { "year": 4, "depreciation": 8000 },
+    { "year": 5, "depreciation": 8000 }
+  ]
+}
+```
+
+## Validation Rules
+
+Invalid input returns **HTTP 400** with a JSON error message, e.g. `{ "error": "..." }`.
+
+- `cost` — required, must be a positive number
+- `salvageValue` — required, must be a number >= 0 and cannot be greater than `cost`
+- `duration` — required, must be a positive integer
+
+## Installation
+
+```bash
+npm install
+```
+
+## Start the Server
+
+```bash
+npm start
+```
+
+The server runs on `http://localhost:3000`.
+
+## Run Tests
+
+```bash
+npm test
+```
+
+## Project Structure
+
+```
+asset-depreciation/
+├── src/
+│   ├── app.js                        # Express app setup
+│   ├── server.js                     # Server entry point
+│   ├── routes/
+│   │   └── depreciation.routes.js    # Route definitions
+│   ├── controllers/
+│   │   └── depreciation.controller.js # Request validation & response handling
+│   └── services/
+│       └── depreciation.service.js    # Depreciation calculation logic
+├── tests/
+│   └── depreciation.test.js          # API tests (Jest + Supertest)
+├── package.json
+├── .gitignore
+└── README.md
+```
