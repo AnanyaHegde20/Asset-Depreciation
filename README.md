@@ -98,13 +98,10 @@ asset-depreciation/
 
 ## Screenshots of Postman validation
 
-<img width="785" height="478" alt="Screenshot 2026-08-25 101851" src="https://github.com/user-attachments/assets/1bbf86a5-7998-4f84-99da-c03ceb7fd3da" />
+<img width="785" height="461" alt="Screenshot 2026-08-25 101851" src="https://github.com/user-attachments/assets/aa37dc30-9dde-468a-b62a-0b08d8a193f6" />
 
-<img width="694" height="341" alt="Screenshot 2026-08-25 105221" src="https://github.com/user-attachments/assets/f5f3b30d-264f-4b43-9075-6a35f00c5871" />
+<img width="694" height="328" alt="Screenshot 2026-08-25 105221" src="https://github.com/user-attachments/assets/5110c24a-0d63-4ac3-8a5e-843935d474c0" />
 
+<img width="787" height="454" alt="Screenshot 2026-08-25 101948" src="https://github.com/user-attachments/assets/1fa6d21e-dc23-46e8-bf67-b6d30e6876b3" />
 
-<img width="787" height="476" alt="Screenshot 2026-08-25 101948" src="https://github.com/user-attachments/assets/21bae687-a351-441c-a9e5-56cbdb3f3e34" />
-
-<img width="689" height="397" alt="Screenshot 2026-08-25 103116" src="https://github.com/user-attachments/assets/dc025804-ecf5-4273-97d5-c30c4dd9d9c2" />
-
-
+<img width="689" height="389" alt="Screenshot 2026-08-25 103116" src="https://github.com/user-attachments/assets/90cd8c00-b26c-4c95-8a4d-0b7f93eb3a64" />
