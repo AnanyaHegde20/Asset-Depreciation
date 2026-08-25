@@ -95,3 +95,10 @@ asset-depreciation/
 ├── .gitignore
 └── README.md
 ```
+
+## Screenshots of Postman validation
+
+<img width="785" height="478" alt="Screenshot 2026-08-25 101851" src="https://github.com/user-attachments/assets/1bbf86a5-7998-4f84-99da-c03ceb7fd3da" />
+
+<img width="787" height="476" alt="Screenshot 2026-08-25 101948" src="https://github.com/user-attachments/assets/21bae687-a351-441c-a9e5-56cbdb3f3e34" />
+
